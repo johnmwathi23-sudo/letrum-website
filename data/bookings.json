@@ -1,0 +1,22 @@
+[
+  {
+    "id": "BK1705939200000",
+    "customer": "Alice Smith",
+    "email": "alice@example.com",
+    "phone": "+254712345678",
+    "service": "Car Rental (SUV)",
+    "date": "2024-02-10",
+    "status": "Confirmed",
+    "message": "Need a child seat."
+  },
+  {
+    "id": "BK1705942800000",
+    "customer": "Bob Jones",
+    "email": "bob@example.com",
+    "phone": "+254787654321",
+    "service": "Flight (Nairobi -> Mombasa)",
+    "date": "2024-02-12",
+    "status": "Pending",
+    "message": ""
+  }
+]

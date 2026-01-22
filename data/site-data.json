@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "title": "Experience Kenya Like Never Before",
+    "subtitle": "Premium tours, reliable transport, and seamless logistics tailored for you.",
+    "backgroundImage": "/uploads/1769080551490-nairobi-6.jpg",
+    "ctaText": "Explore Packages"
+  },
+  "about": {
+    "title": "About Letrum Agency",
+    "content": [
+      "Welcome to **Letrum Agency Limited**, your premier partner for all travel and logistics needs in Kenya. We have rebranded to serve you better with a wider range of services and a renewed commitment to excellence.",
+      "We specialize in providing top-tier tours and safaris, reliable car rental services, seamless airport transfers, and efficient corporate travel management. Our mission is to make every journey memorable, safe, and hassle-free.",
+      "Whether you are planning a dream vacation to the Maasai Mara, need a fleet for your business, or require quick flight ticketing, Letrum Agency is here to deliver with professionalism and care."
+    ],
+    "image": "/uploads/1769080367190-8YWNRl.jpg",
+    "features": [
+      "Expert Local Knowledge & Guides",
+      "Modern, Well-Maintained Fleet",
+      "24/7 Customer Support",
+      "Competitive Pricing",
+      "Tailored Travel Packages"
+    ]
+  },
+  "tours": [
+    {
+      "id": "maasai-mara",
+      "title": "Maasai Mara Migration Safari",
+      "description": "Witness the great migration in the world-famous Maasai Mara National Reserve.",
+      "price": "From $450",
+      "duration": "3 Days / 2 Nights",
+      "image": "/uploads/1769080420713-back-view-african-american-male-watching-elephants-safari.jpg",
+      "features": [
+        "Game Drives",
+        "Full Board",
+        "Transport"
+      ]
+    },
+    {
+      "id": "coastal-paradise",
+      "title": "Coastal Paradise Getaway",
+      "description": "Relax on the pristine white sands of Diani Beach with our exclusive package.",
+      "price": "From $350",
+      "duration": "4 Days / 3 Nights",
+      "image": "/uploads/1769080434721-beautiful-woman-vacation-by-ocean.jpg",
+      "features": [
+        "Beach Resort",
+        "Flights Included",
+        "All Inclusive"
+      ]
+    },
+    {
+      "id": "nairobi-city",
+      "title": "Nairobi City Excursion",
+      "description": "Explore the Giraffe Centre, Elephant Orphanage, and Nairobi National Park.",
+      "price": "From $100",
+      "duration": "1 Day",
+      "image": "/uploads/1769080457433-closeup-shot-beautiful-bird-sitting-pick-up.jpg",
+      "features": [
+        "National Park",
+        "Giraffe Centre",
+        "Lunch"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "1",
+      "title": "5 Reasons to Visit Maasai Mara This Season",
+      "excerpt": "Discover the magic of the wild with our comprehensive guide to the Mara migration.",
+      "date": "Jan 15, 2024",
+      "category": "Travel Tips",
+      "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?q=80&w=800&auto=format&fit=crop"
+    },
+    {
+      "id": "2",
+      "title": "Top 10 Hidden Gems in Coastal Kenya",
+      "excerpt": "Explore pristine beaches and cultural sites off the beaten path.",
+      "date": "Jan 10, 2024",
+      "category": "Destinations",
+      "image": "/uploads/1769080601724-52fc.webp"
+    },
+    {
+      "id": "3",
+      "title": "Corporate Travel: Saving Time and Money",
+      "excerpt": "How Letrum Agency streamlines business logistics for Kenyan companies.",
+      "date": "Jan 05, 2024",
+      "category": "Business",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=800&auto=format&fit=crop"
+    }
+  ]
+}
